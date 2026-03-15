@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there 👋, I'm Bibhuprasad Samal<br><br>🎓 B.Tech Computer Science & Engineering Student  <br>💻 Aspiring Software Developer | Backend Enthusiast  <br>🌱 Currently learning: Data Structures & Algorithms in Java  
+Hi there 👋, I'm Bibhuprasad Samal<br><br>🎓 B.Tech Computer Science & Engineering Student  <br>💻 Aspiring Software Developer | Backend Enthusiast  <br>🌱 Currently learning: Full Stack Development and Data Structures & Algorithms in Java  
 
 
 ## 🌐 Socials:
